@@ -1,4 +1,3 @@
-# Notas Talleres
 | Devs          | Nota Final | 1-my-motivation | 2-poster-magazine | 3-form-a11y |
 | ------------- | ---------- | --------------- | ----------------- | ----------- |
 | Persona 1     |            |                 |                   |             |
